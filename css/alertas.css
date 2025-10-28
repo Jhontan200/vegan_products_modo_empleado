@@ -1,0 +1,143 @@
+.filter-controls-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.search-box {
+    flex-grow: 1;
+    max-width: 400px;
+}
+
+.stock-legend {
+    display: flex;
+    gap: 15px;
+    font-size: 0.9em;
+    align-items: center;
+}
+
+.legend-item {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #ccc;
+    margin-right: 3px;
+    vertical-align: middle;
+}
+
+.low-stock-indicator {
+    background-color: #fffacd;
+    border-color: #ffc107;
+}
+
+.out-of-stock-indicator {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+}
+
+.low-stock {
+    background-color: #fffacd;
+    border-left: 5px solid #ffc107;
+}
+
+.out-of-stock {
+    background-color: #f8d7da;
+    border-left: 5px solid #dc3545;
+    color: #49000a;
+    font-weight: bold;
+}
+
+.data-table tr {
+    transition: background-color 0.3s ease;
+}
+
+.data-table tr.status-pendiente {
+    background-color: #fffacd; 
+    border-left: 5px solid #ffc107; 
+}
+
+.data-table tr.status-entregado {
+    background-color: #d4edda; 
+    border-left: 5px solid #28a745; 
+}
+
+.data-table tr.status-cancelado {
+    background-color: #f8d7da;
+    border-left: 5px solid #dc3545; 
+    opacity: 0.8; 
+}
+
+.data-table tr.inactive-record {
+    opacity: 0.5;
+    font-style: italic;
+    text-decoration: line-through;
+}
+
+.data-table small.text-muted {
+    font-size: 0.8em;
+    color: #6c757d !important;
+}
+
+.order-status-display {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+    min-width: 80px;
+    text-align: center;
+}
+
+.order-status-display.status-pendiente {
+    background-color: #fffacd;
+    color: #856404;
+    border: 1px solid #ffc107;
+}
+
+.order-status-display.status-entregado {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #28a745;
+}
+
+.order-status-display.status-cancelado {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #dc3545;
+}
+
+.details-table img {
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.status-legend { 
+    display: flex;
+    gap: 15px;
+    font-size: 0.9em;
+    align-items: center;
+}
+
+.legend-item {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #ccc;
+    margin-right: 3px;
+    vertical-align: middle;
+    border-radius: 3px; 
+}
+
+.status-pendiente-indicator {
+    background-color: #fffacd;
+    border-color: #ffc107;
+}
+.status-entregado-indicator {
+    background-color: #d4edda;
+    border-color: #28a745;
+}
+.status-cancelado-indicator {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+}
